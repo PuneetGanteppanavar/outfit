@@ -3,12 +3,14 @@
   "configurations": [
     {
       "name": "outfit_ai",
+      "cwd": "${workspaceFolder}/outfit_ai",
       "request": "launch",
       "type": "dart",
       "program": "lib/main.dart"
     },
     {
       "name": "outfit_ai (Gemini: dart_defines.json)",
+      "cwd": "${workspaceFolder}/outfit_ai",
       "request": "launch",
       "type": "dart",
       "program": "lib/main.dart",
