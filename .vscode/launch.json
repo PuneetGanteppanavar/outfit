@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "outfit_ai (no AI key)",
+      "cwd": "${workspaceFolder}/outfit_ai",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "outfit_ai + Gemini",
+      "cwd": "${workspaceFolder}/outfit_ai",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--dart-define=GEMINI_API_KEY=${env:GEMINI_API_KEY}"
+      ]
+    }
+  ]
+}
